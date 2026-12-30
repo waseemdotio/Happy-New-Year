@@ -2588,5 +2588,14 @@ function trainSound(p){if(!au||au.state!='running'||document.hidden||$('g'))retu
 if((p<.25||p>=.75)&&Date.now()-lastChuff>210){lastChuff=Date.now();const t=au.currentTime;noise(t,.17,beat++%4?.2:.34,'bandpass',650);noise(t+.09,.03,.14,'highpass',1800)}}
 (()=>{const G=$('g'),hint=()=>{const d=document.createElement('div');d.id='hint';d.textContent='🔊 Awaz ke liye screen tap karein';document.body.appendChild(d)};
 if(location.hash==='#show'){G.remove();hint();return}
-const r=qrcode(0,'M');r.addData('https://claude.ai/artifact/8xuP48wkmR6kcsq7mcKtAq#show');r.make();$('gq').innerHTML=r.createSvgTag({cellSize:4,margin:4,scalable:true});
-G.onclick=e=>e.stopPropagation();$('go').onclick=e=>{e.stopPropagation();tapped=true;audio();since=Date.now();lastP=1;G.remove()};setInterval(()=>{if($('g'))since=Date.now()},1000)})()</script></body></html>
+const r=qrcode(0,'M');r.addData((location.protocol.startsWith('http')?location.href.split('#')[0]:'https://claude.ai/artifact/8xuP48wkmR6kcsq7mcKtAq')+'#show');r.make();$('gq').innerHTML=r.createSvgTag({cellSize:4,margin:4,scalable:true});
+G.onclick=e=>e.stopPropagation();$('go').onclick=e=>{e.stopPropagation();tapped=true;audio();since=Date.now();lastP=1;G.remove()};setInterval(()=>{if($('g'))since=Date.now()},1000)})()</script><style>/* neeche shaffaf patti: peeche ki tasveer nazar aaye */
+#tk{background:linear-gradient(transparent,#04142f55)!important;border:0!important;box-shadow:none!important}
+#tk span{text-shadow:0 0 3px #000,0 2px 4px #000,0 0 10px #04142f}</style><style>/* shaffaf aur chalta hua background */
+
+body{background:linear-gradient(130deg,#12043a,#0b6fb8,#e0701a,#6b21a8,#12043a)!important;background-size:400% 400%!important;animation:bg 14s ease infinite!important}
+body:before{opacity:.74;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.16) translate(-2.5%,-1.5%)}}
+body:after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(110deg,transparent 35%,#ffffff40 50%,transparent 65%);background-size:300% 100%;animation:sweep 7s linear infinite}
+@keyframes sweep{from{background-position:100% 0}to{background-position:-50% 0}}
+#g{background:#000000a6!important;backdrop-filter:blur(3px)}</style></body></html>
